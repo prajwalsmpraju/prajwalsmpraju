@@ -15,3 +15,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 MY NEWPROJECT HERE
+
+- 🔭 I’m currently working on web application
+- 🌱 I’m currently learning python
+
+- 🤔 I’m looking for help with javascript.
+
+
